@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mazzali Food — Onlayn Ovqat Buyurtma Qilish</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="kafe.css/kafe.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo"><i class="fa-solid fa-utensils"></i> Mazzali</a>
+        
+        <nav class="navbar">
+            <a href="#home">Bosh sahifa</a>
+            <a href="#menu">Menyu</a>
+            <a href="#about">Biz haqimizda</a>
+        </nav>
+
+        <div class="header-right">
+            <div class="user-profile" id="user-profile" style="display: none;">
+                <i class="fa-solid fa-circle-user"></i>
+                <span id="user-name-display">Foydalanuvchi</span>
+                <button id="logout-btn" title="Chiqish" style="background: none; border: none; color: #ff4757; cursor: pointer; margin-left: 10px; font-size: 16px;">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                </button>
+            </div>
+
+            <div class="cart-icon-wrapper" id="cart-icon-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h1>Eng mazzali taomlar — atigi bir necha bosishda!</h1>
+            <p>Issiq va yangi tayyorlangan taomlarni tezkor yetkazib beramiz.</p>
+            <a href="#menu" class="btn-primary">Menyuni ko'rish</a>
+        </div>
+    </section>
+
+    <section class="menu-container" id="menu">
+        <h2 class="section-title">Bizning Menyu</h2>
+
+        <div class="category-buttons">
+            <button class="filter-btn active" data-category="all">Hammasi</button>
+            <button class="filter-btn" data-category="milliy">Milliy taomlar</button>
+            <button class="filter-btn" data-category="fastfood">Fast Food</button>
+            <button class="filter-btn" data-category="drinks">Ichimliklar</button>
+        </div>
+
+        <div class="food-grid" id="food-grid"></div>
+    </section>
+
+    <div class="cart-modal-overlay" id="cart-modal">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3>Sizning Savatingiz</h3>
+                <span class="close-btn" id="close-cart-btn">&times;</span>
+            </div>
+            
+            <div class="cart-body" id="cart-items">
+                </div>
+
+            <div class="cart-footer">
+                <div class="total-price-box">
+                    <span>Jami:</span>
+                    <strong id="cart-total-price">0 so'm</strong>
+                </div>
+                <button class="checkout-btn" id="checkout-btn">Buyurtmani rasmiylashtirish</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="kafe.js/kafe.js"></script>
+</body>
+</html>
